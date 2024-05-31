@@ -4,5 +4,4 @@
 
 # Comparison with [Electricity Network Kit](https://github.com/Theuntextured/electric-network-kit/wiki)
 
-![image](https://github.com/Theuntextured/Electricity-Plugin-Pro/assets/69459631/fd882b05-6ca7-4f78-8dc7-fbc18af20c90)
-
+![image](https://github.com/Theuntextured/Electricity-Plugin-Pro/assets/69459631/b9967814-996a-4c07-bcb5-ed4d92ace9cb)
